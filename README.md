@@ -54,10 +54,10 @@ Tenés dos opciones según si querés usarlo solo en un proyecto o en todos:
 
 ```bash
 # Para un proyecto específico (ejecutá esto dentro del directorio de tu proyecto)
-git clone https://github.com/AgustinGoniDev/claude-brain-skill .claude/skills/claude-brain
+git clone https://github.com/rauldiazmiranda/claude-brain-skill .claude/skills/claude-brain
 
 # Para uso global (disponible en todos tus proyectos)
-git clone https://github.com/AgustinGoniDev/claude-brain-skill ~/.claude/skills/claude-brain
+git clone https://github.com/rauldiazmiranda/claude-brain-skill ~/.claude/skills/claude-brain
 ```
 
 > **La carpeta es `.claude/skills/`, no `.agents/skills/`.** Claude Code busca las skills ahí y sólo
@@ -198,3 +198,7 @@ La arquitectura de tres capas:
 ## Licencia
 
 MIT
+
+## Créditos
+
+Adaptación de skill original creada por Agustín Goñi.
